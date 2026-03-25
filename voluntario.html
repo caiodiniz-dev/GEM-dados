@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Seja um mentor voluntário no GEM Dados - Impacte carreiras com apenas 3 horas mensais.">
+  <title>Seja Voluntário - GEM Dados</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Specific styles for this page if needed, otherwise reusing style.css */
+    .page-header {
+      padding-top: 120px;
+      padding-bottom: 60px;
+      background: radial-gradient(circle at top center, rgba(0, 102, 204, 0.15), transparent 60%);
+    }
+
+    .benefit-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      padding: 2rem;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .benefit-card:hover {
+      border-color: var(--accent-primary);
+      background: rgba(35, 134, 54, 0.05);
+    }
+
+    .role-item {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      align-items: flex-start;
+    }
+
+    .role-check {
+      color: var(--accent-primary);
+      font-size: 1.2rem;
+      margin-top: 4px;
+    }
+
+    .back-link {
+      position: absolute;
+      top: 30px;
+      left: 30px;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .back-link:hover {
+      color: var(--accent-cyan);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">GEM<span class="highlight-text">Dados</span></a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-item">Home</a>
+        <a href="#" target="_blank" class="nav-item">Blog</a>
+        <a href="#" target="_blank" class="nav-item"><i class="fa-brands fa-youtube"></i> YouTube</a>
+        <a href="mailto:hub@gem.ong.br" class="btn btn-sm btn-primary">Aplicar Agora</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Alternar Tema">
+          <i class="fa-solid fa-sun"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="page-header text-center">
+    <div class="container">
+      <span class="badge" style="color: var(--accent-primary); border-color: rgba(0,102,204,0.4); background: rgba(0,102,204,0.1);">Mentoria Voluntária</span>
+      <h1 style="margin-top: 1rem;">Transforme suas <span class="highlight-text" style="color: var(--accent-primary);">3 horas mensais</span> em carreiras transformadas.</h1>
+      <p class="subheadline" style="max-width: 700px; margin: 1rem auto;">O reconhecimento como líder e referência técnica é uma consequência natural da sua generosidade.</p>
+      <a href="#apply" class="btn btn-primary">Quero ser Mentor</a>
+    </div>
+  </header>
+
+  <!-- Pilares -->
+  <section class="section-padding">
+    <div class="container">
+      <h2 class="section-title text-center">Pilares da Mentoria</h2>
+      <div class="grid-3">
+        <div class="card glass-card">
+          <div class="icon-box" style="color: var(--accent-primary);"><i class="fa-solid fa-bullseye"></i></div>
+          <h3>I. Teoria Direcionada</h3>
+          <p>Curadoria do essencial (SQL, Python, Modelagem) para evitar o ciclo interminável de cursos teóricos, focando no que resolve problemas reais.</p>
+        </div>
+        <div class="card glass-card">
+          <div class="icon-box" style="color: var(--accent-primary);"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3>II. Prática Real</h3>
+          <p>Projetos de ponta a ponta com revisões de código autênticas. O mentor traduz sua experiência de campo em aprendizado prático.</p>
+        </div>
+        <div class="card glass-card">
+          <div class="icon-box" style="color: var(--accent-primary);"><i class="fa-solid fa-users-gear"></i></div>
+          <h3>III. Visão de Negócio</h3>
+          <p>Desenvolvimento de soft skills e postura estratégica. O mentor ensina a conectar o código aos objetivos de negócio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefícios (Radiar da Essência) -->
+  <section class="section-padding bg-darker">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>O "Radiar da Essência"</h2>
+        <p class="section-subtitle">Benefícios de fazer parte do time</p>
+      </div>
+      <div class="grid-3">
+        <div class="benefit-card">
+          <h4><i class="fa-solid fa-fingerprint"></i> Personal Branding</h4>
+          <p>O reconhecimento como líder e referência técnica é construído através da visibilidade e impacto que você gera na comunidade.</p>
+        </div>
+        <div class="benefit-card">
+          <h4><i class="fa-solid fa-people-arrows"></i> Networking Sênior</h4>
+          <p>Conexão profunda com outros especialistas que compartilham dos mesmos valores e missão.</p>
+        </div>
+        <div class="benefit-card">
+          <h4><i class="fa-solid fa-graduation-cap"></i> Maestria pelo Ensino</h4>
+          <p>Ensinar é a forma mais refinada de consolidar conceitos complexos e se manter atualizado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compromisso e Trilhas -->
+  <section class="section-padding" id="details">
+    <div class="container">
+      <div class="hero-container" style="align-items: start;">
+        <div>
+          <h2 class="section-title" style="text-align: left;">Compromisso de Micro-Mentoria</h2>
+          <p style="font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 2rem;">
+            Acreditamos na ação sobre o medo. <strong style="color: var(--text-primary);">São apenas 3 horas mensais</strong> (1h síncrona e 2h flexíveis). Um investimento pequeno para um impacto permanente.
+          </p>
+
+          <div class="glass-card" style="padding: 2rem;">
+            <h3 style="margin-bottom: 1.5rem; color: var(--accent-primary);">Trilhas de Atuação</h3>
+
+            <div class="role-item">
+              <i class="fa-regular fa-square-check role-check"></i>
+              <div>
+                <h4>Mentor Técnico (Hard Skills)</h4>
+                <p style="font-size: 0.95rem; color: var(--text-secondary);">Destravar desafios de código em Python (Pandas/Polars), SQL Avançado, Pipelines e Cloud. Realizar Code Reviews.</p>
+              </div>
+            </div>
+
+            <div class="role-item">
+              <i class="fa-regular fa-square-check role-check"></i>
+              <div>
+                <h4>Mentor de Carreira & Negócios</h4>
+                <p style="font-size: 0.95rem; color: var(--text-secondary);">Orientar sobre Storytelling, tradução de problemas de negócio, construção de currículo/LinkedIn e simulações de entrevistas.</p>
+              </div>
+            </div>
+
+            <div class="role-item">
+              <i class="fa-regular fa-square-check role-check"></i>
+              <div>
+                <h4>Especialista Convidado (Deep Dive)</h4>
+                <p style="font-size: 0.95rem; color: var(--text-secondary);">Ministrar masterclasses pontuais sobre IA Generativa, Governança, Real-Time Analytics, etc.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="apply" class="glass-card" style="position: sticky; top: 2rem; border-color: var(--accent-primary);">
+          <h3 class="text-center" style="margin-bottom: 1.5rem;">Junte-se a nós</h3>
+          <p class="text-center" style="margin-bottom: 2rem; font-size: 0.9rem;">Envie um e-mail para receber o convite do programa de voluntariado.</p>
+          <button class="btn btn-primary" style="width: 100%; margin-bottom: 1rem;" onclick="window.location.href='mailto:hub@gem.ong.br'">Aplicar via E-mail</button>
+          <p class="text-center" style="font-size: 0.8rem; color: var(--text-secondary);">Envie seu LinkedIn para: <strong>hub@gem.ong.br</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-section">
+    <div class="container text-center">
+      <p class="copyright">&copy; 2026 GEM Dados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
